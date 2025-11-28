@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">S</div>
+                <h2 class="title">Spotify</h2>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="albums.html">Albums</a></li>
+                    <li><a href="#">Your Library</a></li>
+                    <li><a href="#">Liked Songs</a></li>
+                    <li><a href="#">Discover Weekly</a></li>
+                    <li><a href="#">Release Radar</a></li>
+                    <li><a href="tophits.html">Top Hits</a></li>
+                </ul>
+            </nav>
+            <p class="premium">Premium Plan • Enjoy ad-free music</p>
+        </aside>
+
+        <!-- Main content -->
+        <main class="main">
+            <div class="topbar">
+                <input type="text" id="search" placeholder="Search for artists, songs, or podcasts">
+            </div>
+
+            <section class="hero">
+                <h2>Good Evening</h2>
+                <p>Your personalized mixes and recommendations</p>
+            </section>
+
+            <section class="songs">
+                <h3>Recommended for you</h3>
+                <div class="song-grid">
+                    <!-- JS sẽ tự động điền danh sách bài hát ở đây -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Player -->
+    <div class="player">
+        <div class="player-left">
+            <img src="https://via.placeholder.com/60" alt="cover">
+            <div>
+                <p id="current-title">Chưa phát bài hát nào</p>
+                <p class="artist">Album</p>
+            </div>
+            <div class="player-controls">
+                <i class="bi bi-skip-backward-fill" id="prev-btn" title="Next bài"></i>
+                <i class="bi bi-play-circle-fill" id="play-btn" title="Play/Pause"></i>
+                <i class="bi bi-skip-forward-fill" id="seek-btn" title="Tua 10s"></i>
+            </div>
+        </div>
+        <div class="player-center">
+            <i class="bi bi-skip-backward-fill"></i>
+            <i class="bi bi-play-circle-fill play-btn"></i>
+            <i class="bi bi-skip-forward-fill"></i>
+        </div>
+        <div class="player-right">
+            <input type="range" class="volume-slider" min="0" max="100" value="50">
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.js"></script>
+    <script src="./script.js"></script>
+    <script>
+        window.embeddedChatbotConfig = {
+            chatbotId: "8Y94i4lvrUqHhKOfLhNY3",
+            domain: "www.chatbase.co"
+        }
+    </script>
+    <script src="https://www.chatbase.co/embed.min.js" chatbotId="8Y94i4lvrUqHhKOfLhNY3" domain="www.chatbase.co" defer>
+    </script>
+</body>
+
+</html>
